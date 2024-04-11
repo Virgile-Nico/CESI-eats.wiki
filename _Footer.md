@@ -1,4 +1,4 @@
-![image](https://github.com/Virgile-Nico/CESI-eats/assets/165790640/58c83251-6995-498e-9972-66ef0e8d6f99)
+![image](https://github.com/Virgile-Nico/CESI-eats/assets/165790640/6adf0ef9-1c77-44ef-9a1c-957471e7c28b)
 ---
 
 Pour toute question ou assistance supplémentaire, veuillez contacter l'équipe technique de CESI Eats à l'adresse suivante : [contact@cesieats.com](mailto:contact@cesieats.com).
