@@ -7,6 +7,6 @@
     - [Technologies Utilisées](#technologies-utilisées)
 - [Contribution](#contribution)
 - [Environnement de Développement](#environnement-de-développement)
-- [Spécifications pour les Développeurs Tiers](#spécifications-pour-les-développeurs-tiers)
-- [Spécifications pour le Service Technique Interne](#spécifications-pour-le-service-technique-interne)
+- [Spécifications pour les Développeurs Tiers](#Développeur-tiers)
+- [Spécifications pour le Service Technique Interne](#Techniciens)
 - [Footer](#footer)
