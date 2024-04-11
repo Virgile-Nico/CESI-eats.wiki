@@ -7,5 +7,5 @@
     - [Technologies Utilisées](#technologies-utilisées)
 - [Contribution](#contribution)
 - [Environnement de Développement](#environnement-de-développement)
-- [Spécifications pour les Développeurs Tiers](#Développeur-tiers)
-- [Spécifications pour le Service Technique Interne](#Techniciens)
+- [Spécifications pour les Développeurs Tiers](https://github.com/Virgile-Nico/CESI-eats/wiki/D%C3%A9veloppeur-Tiers)
+- [Spécifications pour le Service Technique Interne](https://github.com/Virgile-Nico/CESI-eats/wiki/Techniciens)
