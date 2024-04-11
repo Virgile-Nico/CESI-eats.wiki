@@ -18,13 +18,13 @@ Si vous avez repéré un bug, une amélioration possible ou si vous souhaitez aj
 
 Nous sommes ouverts aux suggestions d'amélioration ! Si vous avez des idées pour rendre CESI Eats encore meilleur, veuillez ouvrir une **Issue** sur GitHub et décrire votre proposition en détail.
 
-Vous pouvez également nous contacter sur notre outil de ticketing interne Zammad mis en ligne à l'adresse suivante : (adresse)[]
+Vous pouvez également nous contacter sur notre outil de ticketing interne Zammad mis en ligne à l'adresse suivante : [adresse](adresse)
 
 ### Tester et Signaler des Bogues
 
 Votre aide pour tester l'application et signaler les bogues est précieuse ! Si vous rencontrez un comportement inattendu ou un problème, veuillez le signaler en ouvrant une **Issue** sur GitHub. Assurez-vous de fournir des détails clairs sur la façon de reproduire le problème.
 
-Vous pouvez également nous contacter sur notre outil de ticketing interne Zammad mis en ligne à l'adresse suivante : (adresse)[]
+Vous pouvez également nous contacter sur notre outil de ticketing interne Zammad mis en ligne à l'adresse suivante : [adresse](adresse)
 
 ### Contribuer à la Documentation
 
@@ -37,7 +37,7 @@ La documentation est un aspect crucial de tout projet. Si vous souhaitez amélio
 
 ## Contact
 
-Si vous avez des questions ou des préoccupations concernant la contribution au projet CESI Eats, n'hésitez pas à contacter l'équipe de développement à l'adresse suivante : [adresse-email@cesieats.com](mailto:adresse-email@cesieats.com).
+Si vous avez des questions ou des préoccupations concernant la contribution au projet CESI Eats, n'hésitez pas à contacter l'équipe de développement à l'adresse suivante : [contact@cesieats.com](mailto:contact@cesieats.com).
 
 Nous vous remercions pour votre intérêt et votre engagement envers le projet CESI Eats !
 
