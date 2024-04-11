@@ -16,6 +16,9 @@ Les développeurs tiers ont la possibilité de gérer leur compte selon les acti
 
 Les développeurs tiers ont accès à l'API de CESI Eats pour interagir avec la plateforme. Les fonctionnalités de l'API sont accessibles en fonction de la clé de sécurité attribuée à chaque développeur tiers. Les actions possibles via l'API comprennent : 
 
+|Route|Données retournées|
+|---|---|
+
 ## Considérations de Sécurité
 
 L'accès à certaines fonctionnalités de l'API est limité par une clé de sécurité unique attribuée à chaque développeur tiers. Il est crucial que les développeurs tiers protègent cette clé de sécurité et ne la partagent pas avec des tiers non autorisés. Toute utilisation abusive de la clé de sécurité peut entraîner des mesures disciplinaires, voire la révocation de l'accès à l'API.
